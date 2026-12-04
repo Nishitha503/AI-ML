@@ -16,3 +16,10 @@ pip install -r requirements.txt
 python run_experiments.py --epochs 15
 ```
 (CIFAR-10 is automatically downloaded to `data/` on first run.)
+
+## Contributors
+- [@Nishitha503](https://github.com/Nishitha503) (Nishitha Shehara De Alwis)
+- [@Shamika004](https://github.com/Shamika004) (Shamika Madushan)
+- [@samindi2003](https://github.com/samindi2003)
+- [@sharangigallage4-beep](https://github.com/sharangigallage4-beep)
+
