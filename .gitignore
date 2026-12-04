@@ -1,0 +1,15 @@
+# CIFAR-10 dataset downloads (large binary batches; auto-downloaded by torchvision)
+data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
